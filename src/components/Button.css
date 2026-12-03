@@ -1,0 +1,245 @@
+.ace-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  position: relative;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform 100ms ease;
+}
+
+.ace-btn:focus-visible,
+.ace-btn.is-focused {
+  outline: 2px solid var(--stroke-focus);
+  outline-offset: 2px;
+}
+
+.ace-btn:active:not(:disabled),
+.ace-btn.is-pressed {
+  transform: translateY(1px);
+}
+
+.ace-btn:disabled,
+.ace-btn[aria-disabled='true'] {
+  background-color: var(--fill-base-disabled);
+  color: var(--text-disabled);
+  border-color: transparent;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Sizes */
+.ace-btn--medium {
+  height: var(--btn-default-height);
+  padding: 0 var(--btn-default-px);
+  gap: var(--btn-default-gap);
+  font-size: 16px;
+}
+
+.ace-btn--small {
+  height: var(--btn-small-height);
+  padding: 0 var(--btn-small-px);
+  gap: var(--btn-small-gap);
+  font-size: 13.33px;
+}
+
+/* Layouts: Icon Only & Vertical */
+.ace-btn--icon-only.ace-btn--medium {
+  width: var(--btn-default-height);
+  padding: 0;
+}
+
+.ace-btn--icon-only.ace-btn--small {
+  width: var(--btn-small-height);
+  padding: 0;
+}
+
+.ace-btn--vertical {
+  flex-direction: column;
+  height: auto;
+  min-width: 72px;
+}
+
+.ace-btn--vertical.ace-btn--medium {
+  padding: 10px 14px;
+  gap: 6px;
+}
+
+.ace-btn--vertical.ace-btn--small {
+  padding: 8px 10px;
+  gap: 4px;
+}
+
+/* 1. Brand - Primary */
+.ace-btn--brand-primary {
+  background-color: var(--ace-red-1000);
+  color: var(--text-inverse-strong);
+  box-shadow: var(--shadow-raised);
+}
+.ace-btn--brand-primary:hover:not(:disabled),
+.ace-btn--brand-primary.is-hovered {
+  background-color: var(--ace-red-dark);
+}
+.ace-btn--brand-primary:active:not(:disabled),
+.ace-btn--brand-primary.is-pressed {
+  background-color: #8a000f;
+}
+
+/* 2. Brand - Secondary */
+.ace-btn--brand-secondary {
+  background-color: var(--ace-blue-secondary);
+  color: var(--text-inverse-strong);
+  box-shadow: var(--shadow-raised);
+}
+.ace-btn--brand-secondary:hover:not(:disabled),
+.ace-btn--brand-secondary.is-hovered {
+  background-color: var(--ace-blue-bright);
+}
+.ace-btn--brand-secondary:active:not(:disabled),
+.ace-btn--brand-secondary.is-pressed {
+  background-color: var(--ace-blue-members);
+}
+
+/* 3. Brand - Subtle */
+.ace-btn--brand-subtle {
+  background-color: transparent;
+  color: var(--text-brand);
+}
+.ace-btn--brand-subtle:hover:not(:disabled),
+.ace-btn--brand-subtle.is-hovered {
+  background-color: rgba(224, 0, 25, 0.08);
+  color: var(--ace-red-dark);
+}
+.ace-btn--brand-subtle:active:not(:disabled),
+.ace-btn--brand-subtle.is-pressed {
+  background-color: rgba(224, 0, 25, 0.16);
+}
+
+/* 4. Inverted */
+.ace-btn--inverted {
+  background-color: var(--fill-base-inverse-strong);
+  color: var(--text-strong);
+  box-shadow: var(--shadow-raised);
+}
+.ace-btn--inverted:hover:not(:disabled),
+.ace-btn--inverted.is-hovered {
+  background-color: var(--fill-base-inverse-light);
+}
+.ace-btn--inverted:active:not(:disabled),
+.ace-btn--inverted.is-pressed {
+  background-color: var(--fill-base-inverse-press);
+}
+
+/* 5. Inverted - Subtle */
+.ace-btn--inverted-subtle {
+  background-color: transparent;
+  color: var(--text-inverse-strong);
+}
+.ace-btn--inverted-subtle:hover:not(:disabled),
+.ace-btn--inverted-subtle.is-hovered {
+  background-color: rgba(250, 250, 250, 0.14);
+}
+.ace-btn--inverted-subtle:active:not(:disabled),
+.ace-btn--inverted-subtle.is-pressed {
+  background-color: rgba(250, 250, 250, 0.24);
+}
+
+/* 6. Neutral */
+.ace-btn--neutral {
+  background-color: var(--fill-base-strong);
+  color: var(--text-inverse-strong);
+  box-shadow: var(--shadow-raised);
+}
+.ace-btn--neutral:hover:not(:disabled),
+.ace-btn--neutral.is-hovered {
+  background-color: #4d4d4d;
+}
+.ace-btn--neutral:active:not(:disabled),
+.ace-btn--neutral.is-pressed {
+  background-color: #1a1a1a;
+}
+
+/* 7. Neutral - Outlined */
+.ace-btn--neutral-outlined {
+  background-color: transparent;
+  color: var(--text-strong);
+  border-color: var(--stroke-base-solid);
+}
+.ace-btn--neutral-outlined:hover:not(:disabled),
+.ace-btn--neutral-outlined.is-hovered {
+  background-color: var(--fill-base-hover);
+}
+.ace-btn--neutral-outlined:active:not(:disabled),
+.ace-btn--neutral-outlined.is-pressed {
+  background-color: var(--fill-base-press);
+}
+
+/* 8. Neutral - Subtle */
+.ace-btn--neutral-subtle {
+  background-color: transparent;
+  color: var(--text-strong);
+}
+.ace-btn--neutral-subtle:hover:not(:disabled),
+.ace-btn--neutral-subtle.is-hovered {
+  background-color: var(--fill-base-hover);
+}
+.ace-btn--neutral-subtle:active:not(:disabled),
+.ace-btn--neutral-subtle.is-pressed {
+  background-color: var(--fill-base-press);
+}
+
+/* 9. Danger */
+.ace-btn--danger {
+  background-color: var(--status-error);
+  color: var(--text-inverse-strong);
+  box-shadow: var(--shadow-raised);
+}
+.ace-btn--danger:hover:not(:disabled),
+.ace-btn--danger.is-hovered {
+  background-color: #c2531c;
+}
+.ace-btn--danger:active:not(:disabled),
+.ace-btn--danger.is-pressed {
+  background-color: #a44212;
+}
+
+/* 10. Danger - Outlined */
+.ace-btn--danger-outlined {
+  background-color: transparent;
+  color: var(--status-error);
+  border-color: var(--status-error);
+}
+.ace-btn--danger-outlined:hover:not(:disabled),
+.ace-btn--danger-outlined.is-hovered {
+  background-color: rgba(217, 101, 43, 0.1);
+}
+.ace-btn--danger-outlined:active:not(:disabled),
+.ace-btn--danger-outlined.is-pressed {
+  background-color: rgba(217, 101, 43, 0.2);
+}
+
+/* 11. Danger - Subtle */
+.ace-btn--danger-subtle {
+  background-color: transparent;
+  color: var(--status-error);
+}
+.ace-btn--danger-subtle:hover:not(:disabled),
+.ace-btn--danger-subtle.is-hovered {
+  background-color: rgba(217, 101, 43, 0.1);
+}
+.ace-btn--danger-subtle:active:not(:disabled),
+.ace-btn--danger-subtle.is-pressed {
+  background-color: rgba(217, 101, 43, 0.2);
+}
